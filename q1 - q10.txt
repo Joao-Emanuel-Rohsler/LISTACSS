@@ -1,0 +1,85 @@
+1. O que é CSS?
+
+CSS (Cascading Style Sheets) é uma linguagem de estilo usada para definir a aparência de páginas HTML.
+Ele controla cores, fontes, espaçamentos, layouts e responsividade, permitindo separar estrutura (HTML) de estilo (CSS).
+Importância: facilita manutenção, reutilização de estilos e melhora a experiência do usuário.
+
+2. Diferença entre CSS Inline, Interno e Externo
+
+Inline: definido diretamente no elemento HTML com o atributo style="".
+Ex: <p style="color:red;">Texto</p>
+
+Útil para ajustes rápidos, mas não recomendado para grandes projetos.
+
+Interno: dentro da tag <style> no próprio documento HTML.
+
+Bom para páginas pequenas.
+
+Externo: em um arquivo .css separado.
+
+Melhor prática para projetos, pois permite reutilização e organização.
+
+3. Seletores CSS
+
+Elemento: p { color: red; } → seleciona todos os <p>.
+
+Classe: .destaque { color: blue; } → aplica-se a elementos com class="destaque".
+
+ID: #titulo { font-size: 20px; } → aplica-se ao elemento com id="titulo".
+
+4. Diferença entre Classe e ID
+
+Classe (.classe): pode ser aplicada a vários elementos.
+
+ID (#id): deve ser usado em um único elemento único na página.
+Use classe para estilos reaproveitáveis e ID para elementos únicos.
+
+5. Box Model
+
+Todo elemento é uma caixa com:
+
+Content (conteúdo)
+
+Padding (espaço interno)
+
+Border (borda)
+
+Margin (espaço externo)
+
+6. Propriedades de Texto
+
+Cor: color: blue;
+
+Tamanho: font-size: 18px;
+
+Alinhamento: text-align: justify;
+
+7. Flexbox
+
+Um método moderno de layout que facilita alinhar e distribuir elementos dentro de um contêiner.
+Exemplo: criar layouts responsivos sem precisar de floats.
+
+8. Unidades de Medida
+
+Absolutas (px): tamanho fixo, independente da tela.
+
+Relativas (em, rem, %): adaptam-se ao tamanho da fonte ou do contêiner.
+Para responsividade, prefira relativas.
+
+9. Pseudo-classes e Pseudo-elementos
+
+Pseudo-classe: estado especial de um elemento.
+Ex: a:hover { color: red; }
+
+Pseudo-elemento: estiliza parte de um elemento.
+Ex: p::first-line { font-weight: bold; }
+
+10. Media Queries
+
+Permitem aplicar estilos dependendo do tamanho da tela ou dispositivo.
+Essenciais para design responsivo.
+Exemplo:
+
+@media (max-width: 600px) {
+  body { background: lightblue; }
+}
